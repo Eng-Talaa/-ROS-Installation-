@@ -32,6 +32,8 @@ Updated the Ubuntu packages using:
 sudo apt update && sudo apt upgrade -y
 ```
 
+![Update Ubuntu](update1.jpg)
+
 ### 4. Install Required Packages
 
 Installed the required packages:
@@ -40,6 +42,8 @@ Installed the required packages:
 sudo apt install software-properties-common curl -y
 ```
 
+![Install Required Packages](setup_ROS.jpg)
+
 ### 5. Add the ROS Repository Key
 
 Added the ROS repository key:
@@ -47,6 +51,8 @@ Added the ROS repository key:
 ```bash
 sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o /usr/share/keyrings/ros-archive-keyring.gpg
 ```
+
+![Add ROS Repository Key](setup_ROS.jpg)
 
 ### 6. Add the ROS 2 Repository
 
@@ -62,6 +68,8 @@ Then updated the package list:
 sudo apt update
 ```
 
+![Add ROS 2 Repository](setup_ROS2.jpg)
+
 ### 7. Install ROS 2 Humble
 
 Installed ROS 2 Humble Desktop:
@@ -69,6 +77,8 @@ Installed ROS 2 Humble Desktop:
 ```bash
 sudo apt install ros-humble-desktop -y
 ```
+
+![Install ROS 2 Humble](install_ROS.jpg)
 
 ### 8. Configure ROS
 
@@ -83,6 +93,8 @@ Then activated the configuration:
 ```bash
 source ~/.bashrc
 ```
+
+![Configure ROS](install_ROS.jpg)
 
 ### 9. Verify the Installation
 
@@ -104,6 +116,8 @@ The output was:
 humble
 ```
 
+![Verify ROS Installation](verify_installation.jpg)
+
 ## Troubleshooting
 
 During the installation, the `ros2 --version` command displayed the ROS command usage information instead of a version number.
@@ -122,7 +136,7 @@ humble
 
 This confirmed that ROS 2 Humble was successfully installed and configured.
 
-Another point encountered during the setup was that the Ubuntu password was not displayed while typing it. This is normal Linux terminal behavior and did not affect the installation.
+
 
 ## Result
 
